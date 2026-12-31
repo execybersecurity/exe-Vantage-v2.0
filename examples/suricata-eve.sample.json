@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-27T10:00:00+0000",
+  "flow_id": 987654,
+  "event_type": "alert",
+  "src_ip": "192.0.2.10",
+  "src_port": 51515,
+  "dest_ip": "198.51.100.20",
+  "dest_port": 443,
+  "proto": "TCP",
+  "alert": {
+    "signature": "Example lab alert",
+    "severity": 2
+  }
+}

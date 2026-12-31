@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+<title id="title">.exe VANTAGE</title><desc id="desc">Geometric V signal aperture and VANTAGE wordmark.</desc>
+<rect width="640" height="180" rx="22" fill="#07131F"/>
+<g transform="translate(30 24)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 12 L76 132 L142 12" stroke="#27D7E8" stroke-width="12"/>
+<path d="M44 12 L76 76 L108 12" stroke="#B7F36B" stroke-width="7"/>
+<circle cx="76" cy="94" r="8" fill="#27D7E8" stroke="none"/>
+</g>
+<text x="205" y="91" font-family="Inter,Arial,sans-serif" font-size="51" font-weight="700" fill="#EAF4F7">.exe</text>
+<text x="205" y="139" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="600" letter-spacing="7" fill="#27D7E8">VANTAGE</text>
+</svg>

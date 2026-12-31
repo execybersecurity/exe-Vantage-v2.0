@@ -1,0 +1,18 @@
+services:
+  vantage-api:
+    build: .
+    image: exe-vantage:0.2.0
+    environment:
+      VANTAGE_ENV: development
+      VANTAGE_DEMO_TENANT_HEADER: "true"
+      VANTAGE_MAX_EVENT_BYTES: "262144"
+    ports:
+      - "127.0.0.1:8000:8000"
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid,nodev
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
